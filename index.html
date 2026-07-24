@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="id">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Kedai Kopi Senja</title>
+		<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+	</head>
+	<body class="bg-orange-50 text-stone-800 font-sans antialiased">
+		<header>
+			<nav class="bg-stone-900 fixed w-full z-30 top-0 start-0 h-20 flex items-center shadow-md">
+				<div class="max-w-screen-xl w-full flex flex-wrap items-center justify-between mx-auto px-6">
+					<a href="#" class="flex items-center gap-3">
+						<div class="h-11 w-11 rounded-full bg-orange-500 flex items-center justify-center text-2xl shrink-0">
+							☕
+						</div>
+						<span class="self-center text-xl font-bold whitespace-nowrap text-orange-50">
+							Kedai Kopi Senja
+						</span>
+					</a>
+					<ul class="hidden md:flex items-center gap-8 font-medium text-sm">
+						<li><a href="#beranda" class="text-orange-50 hover:text-orange-400 transition-colors">Beranda</a></li>
+						<li><a href="#menu-section" class="text-orange-100/80 hover:text-orange-400 transition-colors">Menu</a></li>
+						<li><a href="#tentang-section" class="text-orange-100/80 hover:text-orange-400 transition-colors">Tentang Kami</a></li>
+					</ul>
+				</div>
+			</nav>
+		</header>
+
+		<section id="beranda" class="relative w-full h-[calc(100vh-80px)] mt-20 overflow-hidden bg-stone-900">
+			<div id="carousel-inner" class="flex w-full h-full transition-transform duration-700 ease-in-out">
+				<figure class="w-full h-full flex-shrink-0 relative">
+					<div class="absolute inset-0 bg-black/40 z-10"></div>
+					<img src="https://loremflickr.com/1400/900/coffeeshop,interior" alt="Suasana dalam kedai kopi" class="w-full h-full object-cover" />
+					<figcaption class="absolute inset-0 z-20 flex flex-col items-center justify-center text-center px-6 text-orange-50">
+						<p class="text-sm uppercase tracking-widest text-orange-300 font-semibold mb-2">Selamat Datang di</p>
+						<p class="text-4xl md:text-5xl font-bold">Kedai Kopi Senja</p>
+					</figcaption>
+				</figure>
+				<figure class="w-full h-full flex-shrink-0 relative">
+					<div class="absolute inset-0 bg-black/40 z-10"></div>
+					<img src="https://loremflickr.com/1400/900/latte,coffee" alt="Kopi susu yang sedang dituang" class="w-full h-full object-cover" />
+					<figcaption class="absolute inset-0 z-20 flex flex-col items-center justify-center text-center px-6 text-orange-50">
+						<p class="text-sm uppercase tracking-widest text-orange-300 font-semibold mb-2">Diseduh Segar Setiap Hari</p>
+						<p class="text-4xl md:text-5xl font-bold">Kopi Pilihan Terbaik</p>
+					</figcaption>
+				</figure>
+				<figure class="w-full h-full flex-shrink-0 relative">
+					<div class="absolute inset-0 bg-black/40 z-10"></div>
+					<img src="https://loremflickr.com/1400/900/coffeebeans" alt="Biji kopi pilihan" class="w-full h-full object-cover" />
+					<figcaption class="absolute inset-0 z-20 flex flex-col items-center justify-center text-center px-6 text-orange-50">
+						<p class="text-sm uppercase tracking-widest text-orange-300 font-semibold mb-2">Biji Kopi Pilihan</p>
+						<p class="text-4xl md:text-5xl font-bold">Dari Petani Lokal</p>
+					</figcaption>
+				</figure>
+			</div>
+			<div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex gap-3 z-30">
+				<button class="carousel-dot w-3 h-3 rounded-full bg-orange-400 transition-all cursor-pointer" aria-label="Ke slide 1"></button>
+				<button class="carousel-dot w-3 h-3 rounded-full bg-white/40 hover:bg-white/70 transition-all cursor-pointer" aria-label="Ke slide 2"></button>
+				<button class="carousel-dot w-3 h-3 rounded-full bg-white/40 hover:bg-white/70 transition-all cursor-pointer" aria-label="Ke slide 3"></button>
+			</div>
+		</section>
+
+		<main class="max-w-screen-xl mx-auto py-20 px-6">
+			<section id="menu-section" class="mb-24">
+				<header class="mb-12 text-center">
+					<p class="text-orange-600 font-semibold uppercase tracking-widest text-sm mb-2">Menu Andalan</p>
+					<h2 class="text-4xl font-bold text-stone-900">Yang Paling Sering Dipesan</h2>
+					<p class="text-stone-500 mt-3 max-w-xl mx-auto">
+						Tiga menu favorit pelanggan yang selalu kami sediakan setiap hari.
+					</p>
+				</header>
+				<ul class="grid grid-cols-1 md:grid-cols-3 gap-6">
+					<li>
+						<article class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-orange-100 transition-shadow duration-300 h-full flex flex-col">
+							<img src="https://tse2.mm.bing.net/th/id/OIP.M0QuWKdFA8fO9PxDek68jgHaHa?r=0&pid=Api&h=220&P=0" alt="Espresso hitam dalam cangkir kecil" class="w-full h-48 object-cover" />
+							<div class="p-6 flex flex-col flex-1">
+								<h3 class="text-lg font-bold text-stone-900 mb-2">Espresso</h3>
+								<p class="text-stone-500 text-sm mb-4 flex-1">
+									Kopi hitam pekat dengan rasa kuat, cocok untuk kamu yang butuh semangat instan.
+								</p>
+								<span class="text-orange-600 font-bold">Rp 18.000</span>
+							</div>
+						</article>
+					</li>
+					<li>
+						<article class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-orange-100 transition-shadow duration-300 h-full flex flex-col">
+							<img src="https://loremflickr.com/600/400/cappuccino" alt="Cappuccino dengan busa susu" class="w-full h-48 object-cover" />
+							<div class="p-6 flex flex-col flex-1">
+								<h3 class="text-lg font-bold text-stone-900 mb-2">Cappuccino</h3>
+								<p class="text-stone-500 text-sm mb-4 flex-1">
+									Perpaduan espresso dan susu berbusa lembut, rasanya creamy dan pas di lidah.
+								</p>
+								<span class="text-orange-600 font-bold">Rp 25.000</span>
+							</div>
+						</article>
+					</li>
+					<li>
+						<article class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-orange-100 transition-shadow duration-300 h-full flex flex-col">
+							<img src="https://loremflickr.com/600/400/croissant,pastry" alt="Croissant di atas piring" class="w-full h-48 object-cover" />
+							<div class="p-6 flex flex-col flex-1">
+								<h3 class="text-lg font-bold text-stone-900 mb-2">Croissant</h3>
+								<p class="text-stone-500 text-sm mb-4 flex-1">
+									Roti renyah berlapis mentega, teman paling pas untuk menemani secangkir kopi.
+								</p>
+								<span class="text-orange-600 font-bold">Rp 15.000</span>
+							</div>
+						</article>
+					</li>
+				</ul>
+			</section>
+
+			<section id="tentang-section" class="max-w-4xl mx-auto">
+				<div class="bg-stone-900 text-orange-50 rounded-3xl p-10 md:p-14 text-center shadow-2xl relative overflow-hidden">
+					<div class="absolute -bottom-14 -right-14 w-44 h-44 bg-orange-500 rounded-full blur-3xl opacity-20"></div>
+					<h2 class="text-3xl font-bold mb-4 relative z-10">Tentang Kedai Kopi Senja</h2>
+					<p class="text-stone-300 mb-8 max-w-2xl mx-auto leading-relaxed relative z-10">
+						Kedai Kopi Senja adalah kedai kopi kecil yang buka sejak sore hingga malam, tempat yang pas
+						untuk bersantai, mengobrol, atau sekadar menikmati secangkir kopi sambil menunggu matahari
+						terbenam.
+					</p>
+					<div class="inline-flex items-center gap-3 bg-stone-800 py-3 px-6 rounded-full border border-stone-700 relative z-10">
+						<svg class="w-5 h-5 text-orange-400" fill="currentColor" viewBox="0 0 20 20">
+							<path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path>
+							<path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path>
+						</svg>
+						<a href="#" class="text-orange-50 hover:text-orange-300 font-medium transition-colors">
+							halo@kopisenja.id
+						</a>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer class="bg-white border-t border-orange-100 mt-10">
+			<div class="max-w-screen-xl mx-auto py-8 px-6 flex flex-col md:flex-row items-center justify-between gap-3">
+				<div class="flex items-center gap-2">
+					<div class="h-8 w-8 rounded-full bg-stone-900 flex items-center justify-center text-base">☕</div>
+					<span class="text-base font-bold text-stone-900">Kedai Kopi Senja</span>
+				</div>
+				<p class="text-stone-400 text-sm text-center">
+					&copy; 2026 Pengembangan Aplikasi Web. All Rights Reserved.
+				</p>
+			</div>
+		</footer>
+		<script src="index.js"></script>
+	</body>
+</html>
